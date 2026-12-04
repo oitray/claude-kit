@@ -18,7 +18,7 @@ A curated collection of reusable building blocks for Claude Code — battle-test
 
 **Personas** — Copy a persona `.md` into `~/.claude/personas/`. Reference it from a command or system prompt to adopt that persona's expertise and style.
 
-**Runbooks** — Copy into your project's `docs/runbooks/` directory. Claude will consult them before making external API calls.
+**Runbooks** — Copy into your project's `docs/runbooks/` directory. Claude will consult them before making external API calls. Skip `firecrawl.md`: that runbook is retired.
 
 ## Customizing
 

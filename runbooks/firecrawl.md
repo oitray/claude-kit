@@ -1,6 +1,6 @@
 # Firecrawl Runbook (RETIRED)
 
-> **RETIRED Dec 3, 2026.** Ray decided "Drop Firecrawl." The service is no longer in use. Firecrawl's v1 API returns HTTP 410 from Dec 10, 2026. Do not use this runbook, the credentials, or the MCP server.
+> **RETIRED Dec 3, 2026.** The decision was made to drop Firecrawl. The service is no longer in use. Firecrawl's v1 API will return HTTP 410 from Dec 10, 2026. Do not use this runbook, the credentials, or the MCP server.
 
 ## Historical (do not use)
 
